@@ -1,0 +1,19 @@
+.list-panel {
+  border: 1px solid #dee2e6;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  width: 500px;
+}
+ul { list-style: none; padding: 0; margin: 0; }
+li {
+  padding: 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+.highlight {
+  background-color: blue;
+  color: white;
+  font-weight: bold;
+}

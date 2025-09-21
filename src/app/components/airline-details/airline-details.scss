@@ -1,0 +1,53 @@
+.details-panel {
+  border: 1px solid #dee2e6;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  text-align: center;
+}
+
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.4s;
+  &:hover { background-color: #a7222f; }
+}
+
+
+.details-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.selected-airline {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #212529;
+}
+
+.slogan {
+  font-style: italic;
+  color: #6c757d;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.airline-info {
+  text-align: left;
+  width: 100%;
+  padding-left: 20px;
+  margin-bottom: 1.5rem;
+}
+

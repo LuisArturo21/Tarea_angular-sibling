@@ -1,0 +1,21 @@
+<div class="details-panel">
+  <div *ngIf="airline; else noSelection" class="details-content">
+    
+    <h2 class="selected-airline">{{ airline.name }}</h2>
+    
+    <p class="slogan">"{{ airline.slogan }}"</p>
+    
+    <div class="airline-info">
+      <p><strong>Hub Principal:</strong> {{ airline.hub }}</p>
+      <p><strong>Tamaño de Flota:</strong> {{ airline.fleetSize }} aviones</p>
+      <p><strong>Alianza:</strong> {{ airline.alliance }}</p>
+      <p><strong>País de Origen:</strong> {{ airline.country }}</p>
+    </div>
+
+    <button (click)="clearSelection()">Limpiar</button>
+  </div>
+  
+  <ng-template #noSelection>
+    <p class="placeholder-text">Selecciona una aerolínea de la lista.</p>
+  </ng-template>
+</div>
